@@ -82,9 +82,11 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 
 ## Oxylabs Web API
 
-[Web API](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=google-news-scraper&groupid=877) is Oxylabs REST API for searching the web and scraping pages in real time. The `/scrape` endpoint includes a dedicated source to scrape Google News data & pull **sources, titles, URLs, and dates from published articles** straight from the News tab of Google Search results, up to 2K free results on a trial. It handles JavaScript rendering, rotating proxies, and geo-targeting for you, returning clean, parsed data so you can focus on processing it instead of maintaining a scraper.
+[Web API](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=google-news-scraper&groupid=877) is Oxylabs REST API for searching the web and scraping pages in real time. The `/scrape` endpoint includes a dedicated source to scrape Google News data & pull **sources, titles, URLs, and dates from published articles** straight from the News tab of Google Search results. It handles JavaScript rendering, rotating proxies, and geo-targeting for you, returning clean, parsed data so you can focus on processing it instead of maintaining a scraper.
 
-After you claim your trial, using Web API consists of three main steps:
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+Using Web API consists of three main steps:
 1. Create a Web API instance and generate an API key via our [dashboard](https://dashboard.oxylabs.io)
 2. Send a request
 3. Retrieve the data in JSON, HTML, or Markdown
