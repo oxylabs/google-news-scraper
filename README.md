@@ -87,7 +87,7 @@ In case the code doesn't work or your project is of bigger scale, please refer t
 To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 Using Web API consists of three main steps:
-1. Create a Web API instance and generate an API key via our [dashboard](https://dashboard.oxylabs.io)
+1. Create a Web API instance and generate an API key via our [dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=google-news-scraper&groupid=877)
 2. Send a request
 3. Retrieve the data in JSON, HTML, or Markdown
 
@@ -163,4 +163,4 @@ Read More Google Scraping Related Repositories: [Google Sheets for Basic Web Scr
 
 ## Contacts
 
-If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=google-news-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). For enterprise inquiries, contact your dedicated account manager.
