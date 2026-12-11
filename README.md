@@ -121,12 +121,17 @@ To see **request samples in other languages** and **parameter values** along wit
 
 ## Practical use cases
 
+
 Whether you're running the free topic-based scraper in this repo or use the Oxylabs Google News scraper, the news data can be used for common workflows like:
 
-1. **Brand monitoring** – track every mention of your company or product in the news and catch new media coverage as soon as it's published.
-2. **AI training data** – collect structured news articles at scale, useful for building datasets to fine-tune or evaluate language models on current events.
-3. **SEO and content research** – compare headlines, publishers, and publication dates across a topic to spot top stories and content gaps.
-4. **Product launch tracking** – follow news articles about product launches in your industry or your competitors' launches, as they appear on Google News.
+| Use case | What you collect |
+| --- | --- |
+| Brand monitoring | Every mention of a company or product in the news, as soon as it is published |
+| AI training data | Structured news articles at scale, for building or evaluating datasets on current events |
+| SEO and content research | Headlines, publishers and publication dates across a topic, which is where content gaps show |
+| Product launch tracking | News about launches in your industry or a competitor's, as it appears on Google News |
+| Publisher analysis | Which outlets cover a topic, and how often each one appears |
+| Sentiment and narrative tracking | How coverage of a story changes in tone and framing over time |
 
 ## Why choose Oxylabs?
 
